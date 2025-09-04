@@ -1,0 +1,20 @@
+# 🚀 Premium Trading App
+
+Ye ek **Streamlit based Premium Trading App** hai jo specially traders ke liye banaya gaya hai.  
+
+## ✨ Features
+- ✅ **User Mode**
+  - Payment submit karna  
+  - Access check karna  
+  - Binance se live market data dekhna  
+
+- 🛠 **Admin Mode**
+  - Pending payments dekhna  
+  - Users ko verify karna  
+  - Verified users ko access dena  
+
+## 📦 Requirements
+App run karne ke liye aapko ye Python libraries install karni hongi:
+
+```bash
+pip install -r requirements.txtstreamlit run app.pyadmin_password = "Irfanh@iderq123"
